@@ -1,6 +1,6 @@
-# 🎓 Système de Gestion Intégré des Stagiaires — CERMES Niger
+# 🎓 Système de Gestion Intégré des Stagiaires
 
-> Une application web full-stack moderne conçue pour centraliser, automatiser et sécuriser le suivi académique et administratif des stagiaires au sein de l'Unité de Recherche et de Formation du CERMES.
+> Une application web full-stack moderne conçue pour centraliser, automatiser et sécuriser le suivi académique et administratif des stagiaires au sein de l'Unité de Recherche et de Formation.
 
 ---
 
